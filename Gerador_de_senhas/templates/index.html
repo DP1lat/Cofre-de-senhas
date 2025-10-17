@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Gerador de Senhas</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Gerador de Senhas</h1>
+        <form method="POST">
+            <p>Tamanho da Senha:</p>
+            <input type="number" name="tamanho" required>
+            <div class="checkbox-container">
+                <div class="checkbox-content">
+                    <input type="checkbox" name="numbers">
+                    <label for="chekcbox">Números</label>
+                </div>
+                <div class="checkbox-content">
+                    <input type="checkbox" name="letters">
+                    <label for="letters">Letras</label>
+                </div>
+                <div class="checkbox-content">
+                    <input type="checkbox" name="symbols">
+                    <label for="symbols">Símbolos</label>
+                </div>
+            </div>
+            <button type="submit">Gerar</button>
+        </form>
+
+        {% if senha %}
+            <div class="resultado">
+                <p>Sua senha:</p>
+                <input type="text" id="campo-senha" value="{{ senha }}" readonly>
+                <div id="button-container">
+                    <button id="limpar">Limpar</button>
+                    <button id="copiar">Copiar</button>
+                </div>
+            </div>
+        {% endif %}
+
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}?v=1.0"></script>
+</body>
+</html>

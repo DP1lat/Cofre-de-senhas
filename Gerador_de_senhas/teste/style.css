@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto';
+    background-color: #3bc562;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+}
+
+.container {
+    text-align: start;
+    background: white;
+    width: 50%;
+    height: 100%;
+    padding: 50px;
+}
+
+.container h1 {
+    text-transform: uppercase;
+    font-size: 3rem;
+    width: 100%;
+    margin-bottom: 50px;
+    border-bottom: 1px solid #cdcdcd;
+    padding-bottom: 30px;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 50px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #cdcdcd;
+    width: 100%;
+}
+
+form p,
+form label {
+    font-weight: bold;
+}
+
+form input[type="number"] {
+    margin-right: 10px;
+    width: 10%;
+    padding: 8px;
+    margin: 10px 0;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.checkbox-container {
+    display: flex;
+    justify-content: center;
+    align-items: space-between;
+}
+
+.checkbox-content {
+    margin: 10px;
+    padding: 10px;
+}
+
+.checkbox-content label {
+    margin: 5px;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 15px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.resultado {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.resultado p {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 50px;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: #000000;
+}
+
+.resultado input[type="text"] {
+    min-width: 40%;
+    width: 50%;
+    padding: 10px;
+    font-size: 1rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-align: center;
+    color: #4d4d4d;
+    border: 1px solid #e1e1e1;
+    border-radius: 5px;
+    outline: none;
+}
+
+#button-container {
+    display: flex;
+    margin-top: 30px;
+    width: 50%;
+    justify-content: space-around;
+}
+
+#limpar {
+    background-color: #b80000;
+}
+
+#copiar {
+    background-color: #3bc562;
+}
